@@ -13,7 +13,7 @@ GitHub: [Vicent0205](https://github.com/Vicent0205)
 
 Google Scholar: [Profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
 
-X (Twitter): @junteng88716710
+X (Twitter) account: @junteng88716710
 
 ## Research Interests and Skills
 
@@ -21,19 +21,19 @@ Natural language processing and machine learning; LLM reasoning and reinforcemen
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology, 2024–Present
+- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024-Present)
   - First-year PhD candidate at HKUST NLP Group
   - Supervisor: Professor Junxian He
-- **B.Eng.**, Shanghai Jiao Tong University, 2020–2024
-  - Graduated in June 2024
+- **B.Eng.**, Shanghai Jiao Tong University (2020-2024)
+  - Graduated from Shanghai Jiao Tong University (SJTU) in June 2024
   - Previously advised by Professor Junxian He during undergraduate studies
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–Present
-- **Research Intern**, Tencent WXG, June 2024–September 2024
+- **Research Intern at MINIMAX** (February 2025 - Present)
+- **Research Intern at Tencent WXG** (June 2024 - September 2024)
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023
+- **Research Intern at Shanghai AI Lab** (June 2023 - December 2023)
   - Advisor: Prof. Yu Cheng
 
 ## Awards
